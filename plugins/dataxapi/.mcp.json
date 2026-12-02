@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "dataxapi": {
+      "url": "https://api.dataxapi.com/mcp?ch=codex-plugin"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "dataxapi",
+  "interface": {
+    "displayName": "DataXAPI"
+  },
+  "plugins": [
+    {
+      "name": "dataxapi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dataxapi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
