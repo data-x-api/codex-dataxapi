@@ -10,7 +10,22 @@
   "homepage": "https://dataxapi.com/?ref=codex-plugin",
   "repository": "https://github.com/data-x-api/codex-dataxapi",
   "license": "MIT",
-  "keywords": ["douyin", "xiaohongshu", "rednote", "wechat", "weibo", "bilibili", "tiktok", "youtube", "instagram", "social-media", "mcp", "抖音", "小红书", "公众号"],
+  "keywords": [
+    "douyin",
+    "xiaohongshu",
+    "rednote",
+    "wechat",
+    "weibo",
+    "bilibili",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "social-media",
+    "mcp",
+    "抖音",
+    "小红书",
+    "公众号"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
@@ -19,7 +34,9 @@
     "longDescription": "在 Codex 里直接取抖音、小红书、微信公众号、视频号、微博、B 站、知乎、快手，以及 TikTok、YouTube、X、Instagram 等平台的公开数据：搜内容、看评论、查账号和作品、看热榜、视频转文字。先查接口和价格，再按次付费取数；失败的调用不收费。",
     "developerName": "DataXAPI",
     "category": "Developer Tools",
-    "capabilities": ["Read"],
+    "capabilities": [
+      "Read"
+    ],
     "websiteURL": "https://dataxapi.com/?ref=codex-plugin",
     "supportURL": "https://github.com/data-x-api/codex-dataxapi/issues",
     "privacyPolicyURL": "https://dataxapi.com/privacy/",
@@ -29,6 +46,8 @@
       "用 DataXAPI 看看这条抖音视频下面大家在说什么",
       "用 DataXAPI 列出这个公众号最近 10 篇文章的标题和链接"
     ],
-    "brandColor": "#2563EB"
+    "brandColor": "#2563EB",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
   }
 }
